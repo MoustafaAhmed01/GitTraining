@@ -8,5 +8,6 @@ public class main {
         System.out.println("This message is from dev1");
         System.out.println("This message is from dev22");
         System.out.println("This message from Dev2 inside feature branch");
+        System.out.println("This is another message from main branch from dev2");
     }
 }
