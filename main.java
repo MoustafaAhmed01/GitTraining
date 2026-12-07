@@ -11,5 +11,6 @@ public class main {
         System.out.println("This is another message from Dev1 inside main branch");
         System.out.println("This is another message from main branch from dev2");
         System.out.println("A new message from dev2 inside main branch");
+        System.out.println("This is a new message from dev1.");
     }
 }
